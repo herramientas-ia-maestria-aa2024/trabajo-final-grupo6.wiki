@@ -1,8 +1,8 @@
 TRABAJO FINAL HERRAMIENTAS PARA LA INTELIGENCIA ARTIFICIAL
 
 Integrantes:
-Edwin Machado
-Jose Masache
+Edwin Machado,
+Jose Masache,
 Raul Guevara
 
 # 1. Introducción
